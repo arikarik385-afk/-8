@@ -29,15 +29,14 @@
 ### 1. Установите Ollama
 
 Скачайте с [ollama.com/download](https://ollama.com/download) и запустите.
+Введите команду ollama list для проверки системы, она должна выдать список моделей.
 
 ### 2. Загрузите модель
-
-```bash
-ollama pull qwen-sau-test
-curl http://localhost:11434/api/tags
+Для полноценной работы последующие команды (после установки ollama) необходимо вводить в терминале, открытом в папке с файлом main.py
 ### 3. Установка зависимости в python
 pip install fastapi uvicorn httpx pydantic
-### 4. Указание пути к фронтенду
+### 4. Указание пути к фронтенду в зависимости от расположения ее на вашем устройстве
 FRONTEND_DIR = r"C:\Users\Ярослав\OneDrive\Desktop\Архив WinRAR\project\frontend" (пример)
 ### 5. Запустите сервер
 python main.py
+http://localhost:8000/

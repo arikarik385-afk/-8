@@ -39,4 +39,5 @@ pip install fastapi uvicorn httpx pydantic
 FRONTEND_DIR = r"C:\Users\Ярослав\OneDrive\Desktop\Архив WinRAR\project\frontend" (пример)
 ### 5. Запустите сервер
 python main.py
+
 http://localhost:8000/
